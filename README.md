@@ -12,7 +12,7 @@
 :D :D :D
 
 
-### - 📫 How to reach me: 
+### - Let's Connect: 
 [LinkedIn](https://www.linkedin.com/in/muhammadrezkaalmaghribi) 
 
 [Email](rezkaalmamuhammad@gmail.com)
