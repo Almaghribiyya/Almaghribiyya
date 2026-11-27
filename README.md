@@ -14,6 +14,8 @@
 
 ### - 📫 How to reach me: 
 [LinkedIn](https://www.linkedin.com/in/muhammadrezkaalmaghribi) 
-[GitHub](https://github.com/Almaghribiyya/)
+
+[Email](rezkaalmamuhammad@gmail.com)
+
 [Portfolio](https://almaghribiyya-portfolio.vercel.app/)
 
