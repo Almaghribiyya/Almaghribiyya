@@ -64,7 +64,7 @@
 ***
 
 #### GitHub Stats
-[![Almaghribiyya GitHub stats](https://github-stats-extended.vercel.app/api?username=Almaghribiyya&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
+[![Almaghribiyya GitHub stats](https://github-stats-extended.vercel.app/api?username=Almaghribiyya&theme_dark=dark_github&show_icons=true)](https://github.com/stats-organization/github-stats-extended)
 
 ***
 
