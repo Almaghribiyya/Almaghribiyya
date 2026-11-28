@@ -6,8 +6,8 @@
 
 ***
 
-#### - 🌱 I’m passionate about **AI Engineer** & **Software Development**
-#### -🎓 B.S. in Computer Science | UPN "Veteran" Jakarta (GPA: 3.87 / 4.00)
+### - 🌱 I’m passionate about **AI Engineer** & **Software Development**
+### -🎓 B.S. in Computer Science | UPN "Veteran" Jakarta (GPA: 3.87 / 4.00)
 
 ***
 
@@ -52,8 +52,9 @@
 
 
 ### - Let's Connect: 
-[LinkedIn](https://www.linkedin.com/in/muhammadrezkaalmaghribi) 
+[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/muhammadrezkaalmaghribi)
 
+https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white
 [Email](rezkaalmamuhammad@gmail.com)
 
 [Portfolio](https://almaghribiyya-portfolio.vercel.app/)
