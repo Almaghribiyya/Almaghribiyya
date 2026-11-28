@@ -1,4 +1,4 @@
-# Hi there, I'm Muhammad Rezka Almaghribi!👋
+# Hi there, I'm Muhammad Rezka Al Maghribi!👋
 
 
 ![Almaghribiyya](Cover1.png)
