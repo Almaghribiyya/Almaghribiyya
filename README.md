@@ -62,8 +62,22 @@
 ![Counter Strike](https://img.shields.io/badge/Counter_Strike-000000?style=for-the-badge&logo=counter-strike&logoColor=white) ![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white) 
 
 ***
+<h4 data-importer="text" align="left">Github Stats</h4>
 
-#### GitHub Stats
+###
+
+<div data-importer="stats" align="center">
+  <img src="https://raw.githubusercontent.com/Almaghribiyya/Almaghribiyya/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
+  <img src="https://raw.githubusercontent.com/Almaghribiyya/Almaghribiyya/languages-output/languages.svg?locale=en&hide_title=true&layout=compact&card_width=320&langs_count=6&theme=radical&hide_border=true&order=2" height="150" alt="languages graph"  />
+</div>
+
+###
+
+<img data-importer="snake" src="https://raw.githubusercontent.com/Almaghribiyya/Almaghribiyya/snake-output/snake.svg" alt="Snake animation" />
+
+###
+
+<!-- #### GitHub Stats -->
 <!-- [![Almaghribiyya GitHub stats](https://github-stats-extended.vercel.app/api?username=Almaghribiyya&hide_title=true&theme=cobalt&show_icons=true)](https://github.com/stats-organization/github-stats-extended)
 
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=Almaghribiyya&layout=compact)](https://github.com/stats-organization/github-stats-extended)
