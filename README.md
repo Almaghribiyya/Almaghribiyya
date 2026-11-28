@@ -73,12 +73,6 @@
 
 ###
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/Almaghribiyya/Almaghribiyya/snake-output/snake.svg" alt="Snake animation" />
-
-###
-
-###
-
 <!-- #### GitHub Stats -->
 <!-- [![Almaghribiyya GitHub stats](https://github-stats-extended.vercel.app/api?username=Almaghribiyya&hide_title=true&theme=cobalt&show_icons=true)](https://github.com/stats-organization/github-stats-extended)
 
