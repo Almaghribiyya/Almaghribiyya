@@ -6,8 +6,8 @@
 
 ***
 
-### - 🌱 I’m passionate about AI Engineer & Software Development
-### -🎓 B.S. in Informatics | UPN "Veteran" Jakarta (GPA: 3.87 / 4.00)
+###  🌱 I’m passionate about AI Engineer & Software Development
+### 🎓 B.S. in Informatics | UPN "Veteran" Jakarta (GPA: 3.87 / 4.00)
 
 ***
 
