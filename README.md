@@ -61,9 +61,14 @@
 
 ![Counter Strike](https://img.shields.io/badge/Counter_Strike-000000?style=for-the-badge&logo=counter-strike&logoColor=white) ![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white) 
 
+***
 
+#### GitHub Stats
+[![Almaghribiyya GitHub stats](https://github-stats-extended.vercel.app/api?username=Almaghribiyya)](https://github.com/stats-organization/github-stats-extended)
 
-#### - Let's Connect: 
+***
+
+#### Let's Connect: 
 [![My Skills](https://skillicons.dev/icons?i=linkedin,gmail&theme=light&)](https://skillicons.dev)
 
 [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/muhammadrezkaalmaghribi) 
