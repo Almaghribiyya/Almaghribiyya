@@ -64,10 +64,10 @@
 ***
 
 #### GitHub Stats
-[![Almaghribiyya GitHub stats](https://github-stats-extended.vercel.app/api?username=Almaghribiyya&hide_title=true&theme=cobalt&show_icons=true)](https://github.com/stats-organization/github-stats-extended)
+<!-- [![Almaghribiyya GitHub stats](https://github-stats-extended.vercel.app/api?username=Almaghribiyya&hide_title=true&theme=cobalt&show_icons=true)](https://github.com/stats-organization/github-stats-extended)
 
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=Almaghribiyya&layout=compact)](https://github.com/stats-organization/github-stats-extended)
-***
+*** -->
 
 #### Let's Connect: 
 [![My Skills](https://skillicons.dev/icons?i=linkedin,gmail&theme=light&)](https://skillicons.dev)
