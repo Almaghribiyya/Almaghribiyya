@@ -55,7 +55,7 @@ jobs:
           replacements = (
               (r'>Total Commits \(last year\):</text>', f'>{label}:</text>'),
               (r'(data-testid="commits"\s*>)[^<]+(?=</text>)', rf'\g<1>{total}'),
-              (r'Total Commits\s+\(last year\)\s*:\s*[\d,.]+[kKmMbB]?', f'{label}: {total}'),
+              (r'Total Commits\s+\(last year\)\s*:\s*\d+(?:[.,]\d+)*[kKmMbB]?', f'{label}: {total}'),
           )
           for pattern, replacement in replacements:
               svg, matches = re.subn(pattern, replacement, svg)
