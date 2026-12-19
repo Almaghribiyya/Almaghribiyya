@@ -8,7 +8,10 @@ on:
 
   push:
     branches:
-    - main
+      - main
+
+concurrency:
+  group: stats-card
 
 jobs:
   generate:
@@ -26,6 +29,42 @@ jobs:
           path: dist/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
+
+      - name: Show contribution calendar total
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+        run: |
+          total=$(gh api graphql \
+            -f 'query=query($login: String!) { user(login: $login) { contributionsCollection { contributionCalendar { totalContributions } } } }' \
+            -f login="$PROFILE_LOGIN" \
+            --jq '.data.user.contributionsCollection.contributionCalendar.totalContributions')
+
+          python3 - "$total" <<'PY'
+          import re
+          import sys
+          from pathlib import Path
+          from xml.etree import ElementTree
+
+          total = str(int(sys.argv[1]))
+          svg_path = Path('dist/stats.svg')
+          svg = svg_path.read_text(encoding='utf-8')
+          label = 'Contributions (last year)'
+
+          # Keep the card layout and update the matching accessibility text.
+          replacements = (
+              (r'>Total Commits \(last year\):</text>', f'>{label}:</text>'),
+              (r'(data-testid="commits"\s*>)[^<]+(?=</text>)', rf'\g<1>{total}'),
+              (r'Total Commits\s+\(last year\)\s*:\s*[\d,.]+[kKmMbB]?', f'{label}: {total}'),
+          )
+          for pattern, replacement in replacements:
+              svg, matches = re.subn(pattern, replacement, svg)
+              if matches != 1:
+                  raise ValueError(f'Expected one match in stats SVG for {pattern!r}, found {matches}')
+
+          ElementTree.fromstring(svg)
+          svg_path.write_text(svg, encoding='utf-8')
+          PY
 
       - name: push stats.svg to the output branch
         uses: peaceiris/actions-gh-pages@v4
